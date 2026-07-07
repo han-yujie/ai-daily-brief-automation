@@ -1,0 +1,365 @@
+sources:
+  # 官方 AI 公司动态
+  - name: OpenAI News
+    type: rss
+    url: https://openai.com/news/rss.xml
+    category: official
+    enabled: true
+    priority: 10
+    language: en
+    tags: [openai, model, api, codex, product]
+
+  - name: Anthropic News
+    type: rss
+    url: https://www.anthropic.com/news/rss.xml
+    category: official
+    enabled: true
+    priority: 10
+    language: en
+    tags: [anthropic, claude, model, ai-safety, agent]
+
+  - name: Google DeepMind Blog
+    type: rss
+    url: https://deepmind.google/discover/blog/rss.xml
+    category: official
+    enabled: true
+    priority: 9
+    language: en
+    tags: [deepmind, gemini, research, model]
+
+  - name: Google Research Blog
+    type: rss
+    url: https://research.google/blog/rss/
+    category: official
+    enabled: true
+    priority: 8
+    language: en
+    tags: [google, research, model, multimodal]
+
+  - name: Meta AI Blog
+    type: web
+    url: https://ai.meta.com/blog/
+    category: official
+    enabled: true
+    priority: 8
+    language: en
+    tags: [meta, llama, open-source, model]
+
+  - name: Microsoft AI Blog
+    type: rss
+    url: https://blogs.microsoft.com/ai/feed/
+    category: official
+    enabled: true
+    priority: 8
+    language: en
+    tags: [microsoft, copilot, product, agent]
+
+  - name: NVIDIA AI Blog
+    type: rss
+    url: https://blogs.nvidia.com/blog/category/deep-learning/feed/
+    category: official
+    enabled: true
+    priority: 8
+    language: en
+    tags: [nvidia, gpu, model, video, image-generation]
+
+  # 论文与研究
+  - name: arXiv cs.AI
+    type: arxiv
+    url: https://export.arxiv.org/api/query?search_query=cat:cs.AI&sortBy=submittedDate&sortOrder=descending&max_results=30
+    category: research
+    enabled: true
+    priority: 7
+    language: en
+    tags: [paper, research, agent, ai]
+
+  - name: arXiv cs.CL
+    type: arxiv
+    url: https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=30
+    category: research
+    enabled: true
+    priority: 7
+    language: en
+    tags: [paper, llm, nlp, rag]
+
+  - name: arXiv cs.LG
+    type: arxiv
+    url: https://export.arxiv.org/api/query?search_query=cat:cs.LG&sortBy=submittedDate&sortOrder=descending&max_results=30
+    category: research
+    enabled: true
+    priority: 7
+    language: en
+    tags: [paper, machine-learning, model]
+
+  - name: arXiv cs.CV
+    type: arxiv
+    url: https://export.arxiv.org/api/query?search_query=cat:cs.CV&sortBy=submittedDate&sortOrder=descending&max_results=30
+    category: research
+    enabled: true
+    priority: 8
+    language: en
+    tags: [paper, computer-vision, image-generation, video-generation]
+
+  - name: Hugging Face Papers
+    type: rss
+    url: https://huggingface.co/papers/rss
+    category: research
+    enabled: true
+    priority: 8
+    language: en
+    tags: [huggingface, paper, model, open-source]
+
+  - name: Papers with Code
+    type: rss
+    url: https://paperswithcode.com/rss
+    category: research
+    enabled: true
+    priority: 7
+    language: en
+    tags: [paper, github, open-source, benchmark]
+
+  # 开源模型与工具
+  - name: Hugging Face Blog
+    type: rss
+    url: https://huggingface.co/blog/feed.xml
+    category: open_source
+    enabled: true
+    priority: 8
+    language: en
+    tags: [huggingface, model, open-source, tool]
+
+  - name: GitHub Trending AI
+    type: web
+    url: https://github.com/trending/python?since=daily
+    category: open_source
+    enabled: true
+    priority: 8
+    language: en
+    tags: [github, trending, ai, open-source]
+
+  - name: GitHub Trending LLM
+    type: web
+    url: https://github.com/trending?since=daily
+    category: open_source
+    enabled: true
+    priority: 8
+    language: en
+    tags: [github, trending, llm, agent]
+
+  - name: GitHub Trending Agent
+    type: web
+    url: https://github.com/trending/javascript?since=daily
+    category: open_source
+    enabled: true
+    priority: 7
+    language: en
+    tags: [github, agent, workflow, automation]
+
+  - name: LangChain Blog
+    type: rss
+    url: https://blog.langchain.com/rss/
+    category: open_source
+    enabled: true
+    priority: 8
+    language: en
+    tags: [langchain, agent, rag, workflow]
+
+  - name: LlamaIndex Blog
+    type: rss
+    url: https://www.llamaindex.ai/blog/rss.xml
+    category: open_source
+    enabled: true
+    priority: 8
+    language: en
+    tags: [llamaindex, rag, agent, workflow]
+
+  - name: Vercel AI SDK Blog
+    type: web
+    url: https://vercel.com/blog/category/ai
+    category: open_source
+    enabled: true
+    priority: 8
+    language: en
+    tags: [vercel, ai-sdk, website-builder, workflow]
+
+  - name: Replicate Blog
+    type: rss
+    url: https://replicate.com/blog/rss.xml
+    category: open_source
+    enabled: true
+    priority: 8
+    language: en
+    tags: [replicate, image-generation, video-generation, model]
+
+  - name: ComfyUI GitHub Releases
+    type: github
+    url: https://github.com/comfyanonymous/ComfyUI/releases
+    category: open_source
+    enabled: true
+    priority: 10
+    language: en
+    tags: [comfyui, image-generation, workflow, github]
+
+  # 行业媒体
+  - name: The Verge AI
+    type: rss
+    url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+    category: media
+    enabled: true
+    priority: 6
+    language: en
+    tags: [media, product, platform]
+
+  - name: TechCrunch AI
+    type: rss
+    url: https://techcrunch.com/category/artificial-intelligence/feed/
+    category: media
+    enabled: true
+    priority: 6
+    language: en
+    tags: [media, startup, product, funding]
+
+  - name: VentureBeat AI
+    type: rss
+    url: https://venturebeat.com/category/ai/feed/
+    category: media
+    enabled: true
+    priority: 6
+    language: en
+    tags: [media, enterprise, agent, platform]
+
+  - name: MIT Technology Review AI
+    type: rss
+    url: https://www.technologyreview.com/topic/artificial-intelligence/feed/
+    category: media
+    enabled: true
+    priority: 7
+    language: en
+    tags: [media, research, trend]
+
+  - name: The Decoder
+    type: rss
+    url: https://the-decoder.com/feed/
+    category: media
+    enabled: true
+    priority: 6
+    language: en
+    tags: [media, model, product]
+
+  - name: The Batch
+    type: rss
+    url: https://www.deeplearning.ai/the-batch/feed/
+    category: media
+    enabled: true
+    priority: 7
+    language: en
+    tags: [media, research, product]
+
+  - name: 机器之心
+    type: web
+    url: https://www.jiqizhixin.com/
+    category: media
+    enabled: true
+    priority: 6
+    language: zh
+    tags: [中文, research, model, product]
+
+  - name: 量子位
+    type: web
+    url: https://www.qbitai.com/
+    category: media
+    enabled: true
+    priority: 6
+    language: zh
+    tags: [中文, product, model, trend]
+
+  - name: 新智元
+    type: web
+    url: https://www.xinzhiyuan.com/
+    category: media
+    enabled: true
+    priority: 5
+    language: zh
+    tags: [中文, model, product]
+
+  - name: 36氪 AI
+    type: web
+    url: https://36kr.com/search/articles/AI?sort=publishTime
+    category: media
+    enabled: true
+    priority: 5
+    language: zh
+    tags: [中文, startup, ecommerce, product]
+
+  - name: InfoQ AI
+    type: web
+    url: https://www.infoq.cn/topic/AI
+    category: media
+    enabled: true
+    priority: 5
+    language: zh
+    tags: [中文, developer, ai, workflow]
+
+  # 和设计 / 电商 / 视频 / 工作流强相关
+  - name: Adobe AI Blog
+    type: web
+    url: https://blog.adobe.com/en/topics/ai
+    category: design_ecommerce_video
+    enabled: true
+    priority: 9
+    language: en
+    tags: [adobe, firefly, photoshop, design, image-generation]
+
+  - name: Figma Blog
+    type: rss
+    url: https://www.figma.com/blog/feed/
+    category: design_ecommerce_video
+    enabled: true
+    priority: 9
+    language: en
+    tags: [figma, design, workflow, website-builder]
+
+  - name: Shopify Blog
+    type: rss
+    url: https://www.shopify.com/blog.atom
+    category: design_ecommerce_video
+    enabled: true
+    priority: 8
+    language: en
+    tags: [shopify, ecommerce, product-photography, independent-site]
+
+  - name: Runway Blog
+    type: web
+    url: https://runwayml.com/research/
+    category: design_ecommerce_video
+    enabled: true
+    priority: 9
+    language: en
+    tags: [runway, video-generation, creative, design]
+
+  - name: Pika Blog
+    type: web
+    url: https://pika.art/blog
+    category: design_ecommerce_video
+    enabled: true
+    priority: 8
+    language: en
+    tags: [pika, video-generation, content-production]
+
+  - name: Midjourney Updates
+    type: web
+    url: https://docs.midjourney.com/hc/en-us/sections/1260804974912-Announcements
+    category: design_ecommerce_video
+    enabled: true
+    priority: 8
+    language: en
+    tags: [midjourney, image-generation, design]
+
+  - name: Stable Diffusion GitHub Releases
+    type: github
+    url: https://github.com/Stability-AI/generative-models/releases
+    category: design_ecommerce_video
+    enabled: true
+    priority: 8
+    language: en
+    tags: [stable-diffusion, image-generation, github, open-source]
